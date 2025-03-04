@@ -203,4 +203,4 @@ Testing & Troubleshooting:
 Ensure your SSH/VNC/xrdp services are running and that your firewall settings are configured to allow the required connections.
 Documentation:
 Keep this document handy as a reference when setting up or troubleshooting remote access and file transfers.
-This comprehensive guide should help you set up and manage remote access and file transfers for your Linux machine effectively. Happy remote working!
+This comprehensive guide should help you set up and manage remote access and file transfers for your Linux machine effectively. Happy remote working
