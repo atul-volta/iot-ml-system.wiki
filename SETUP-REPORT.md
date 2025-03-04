@@ -320,3 +320,5 @@ Development Environment:
 A dedicated virtual environment ensures dependency isolation. Activate it when developing and testing your code.
 
 This report should serve as a reference guide for your project setup and ongoing development process. As your project grows, you can extend this structure and update your automation scripts accordingly.
+
+
